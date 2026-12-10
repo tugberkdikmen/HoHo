@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "title": "Yılbaşı Çekilişi",
+  "updatedAt": "2026-12-10T15:45:28.972Z",
+  "participants": [
+    "Tuğberk",
+    "Cansu",
+    "Efe",
+    "Ege",
+    "Nilsu",
+    "Baran",
+    "Emre",
+    "Doğa",
+    "Berkay",
+    "Ceren Gümüş",
+    "Ceren Kayrakçı",
+    "İbo",
+    "Ilgın"
+  ],
+  "entries": {
+    "Tuğberk": {
+      "salt": "9FIRVTWAIh2FqYsN34Q25w==",
+      "iv": "/dq+FEzeRBEWYDAp",
+      "ct": "zuGlYhDZK1aIETb7jRiGWw2/P2L4TVte2uLGAGeAAm0M3kX7s5lz5Y9FdZUApbQupRlj1IjWJII="
+    },
+    "Cansu": {
+      "salt": "YtX+xuNWVacaHIhesgVcrQ==",
+      "iv": "o0tLs6DwihtgIw9Z",
+      "ct": "YBtad220zmzcIClEo2bn6G7RTsnSVYBfqoG+cKCGaomcMDHQZTy8MN3enH7KwFxir+gX"
+    },
+    "Efe": {
+      "salt": "JiOQC6uOKHMKmPTjAWfEkQ==",
+      "iv": "SqbFw+SBezWM9yNs",
+      "ct": "GLh+nuJO/qirE483eMh0oxa3npj9EIso+BxXq1bUrjKTu2d37ICuOEdXww5e7taXk6TFfF8WBYDHi3Y6uA=="
+    },
+    "Ege": {
+      "salt": "4g5dM5gcc46YEqCpi6v1fQ==",
+      "iv": "GcaNICtTM2GZYaS3",
+      "ct": "4TwM7cWJTGXnM2RQlNPYY2BwNY/ygcnbhRP9ng6Lz8BoMaBBTgKGshn9LgtkxSN9TEg="
+    },
+    "Nilsu": {
+      "salt": "67bpY2QNmAza1hH65Dn08g==",
+      "iv": "ujpFMFNtriX4VQrv",
+      "ct": "+4d1tWeniLRjNg2EPTAp0TqvqA5etCJOahVt4NUtHEXmSjZQNAz0xsGjjSA9n92whLg="
+    },
+    "Baran": {
+      "salt": "3Pfte5poV8dchWbtE20gDA==",
+      "iv": "Nu4Zu5+LYuCMrFGg",
+      "ct": "QylaCQYMx+4j4Hv+qaWuOcQ8N7EFBzVPqD85Zw5CSOvDJV9VraEv4kjgT7d+oZ08YygydiDfBQ=="
+    },
+    "Emre": {
+      "salt": "L2hivHDtvBwC27Vb0kqIiA==",
+      "iv": "kCBDbCz0qD181mbT",
+      "ct": "wwTeyKn9P5MTvqSGyPGd69l4wfDgJS1KcNT2OXEhjjQMD4o1ZZQtQkjc6IYGqtd6BQ=="
+    },
+    "Doğa": {
+      "salt": "iCuFgQhBVvEchjCMCz13dw==",
+      "iv": "ENjfGkBJxnthomUx",
+      "ct": "dCoFMwS07yJWZn2N/IK8H2asd6QpTiBuBZMGVTJg44RcRa99IvE4CR9E9KrZucCG2Y6ei8g="
+    },
+    "Berkay": {
+      "salt": "boqtI5JVSODZBeAsClUIMA==",
+      "iv": "soY1R9O7YZt8aQp4",
+      "ct": "Y1dMezK4yJE4QHzvOB6zVs9rW6YpK/TO8WJtwht8e3MDEWOLvdZ1qAtxRlUJN/AKaTBXBpk="
+    },
+    "Ceren Gümüş": {
+      "salt": "79GpmwAAUMiSQR15H9I5sg==",
+      "iv": "u3uYYy65wZhQ4i3u",
+      "ct": "xj+2WKqZTr+XEHeY6BBdkpMk6nkvQMBjX418ys+iMVaE2z4ibFttuZZLt0ew4Q6Rx1ZcETFOenfvvdUIPg=="
+    },
+    "Ceren Kayrakçı": {
+      "salt": "tTAGumGueaiorrkUci4/Gw==",
+      "iv": "6qrDnuCbmJqWiu4G",
+      "ct": "fil884MgBlg+xQQlsATNTUaQBRUh/2bQesNypB88x8MgcnETCmn8buhmg06oyDZzrTje6z3DMP6DS+UafKU="
+    },
+    "İbo": {
+      "salt": "qj8k04cCfFLzLQZDZoC02Q==",
+      "iv": "NL0z51vZpElFxNP8",
+      "ct": "ga7kDs8q7zho3QOPHbpTOkRxjBLbZxGa7v3xzsWKdxkJhhPTOG0PzcKLR5OIsjmmrbfSUSv74yyz2M6T"
+    },
+    "Ilgın": {
+      "salt": "w0Tn1uZuEXCHKexN3eoXhA==",
+      "iv": "APbNajNi3ylf4Fso",
+      "ct": "QPVBrmZtzQudZXNQMfiNYyvQrYm0s1IoaDSDDys+R05zdzQsGuHpKgTl2+n2WRW3aRhOZC0="
+    }
+  },
+  "admin": {
+    "salt": "IyYckvS8J3cRFFYKOJZkLA==",
+    "iv": "Hv4wWLXZNXBVq7Sj",
+    "ct": "+ZaHO3pgvThJY4A4lvYMfG8bIMNGr0YjXZ/QN5hP3hIlRu5pglR+f6/V2iTcggBUuWSOT8NExF9upEWB6Re1HZ9ZTq9XvAVrP46IcL2uqgRmxjtu3I0jP4eMKEIcsUv9+Cure26v3wB3bWMSAKcDIah0H8Uv0FfoU/9bTsblIrDbeJ8tYZHfj3/IO8hJ9B2MnfZ0m4THVki9Z0+5xAFdwqeISE3T/X669HDB5axEO+k6cjGzdg24ZE//jJr/4wQIlqsBPKGWn1jDuDu6y69hLeKiLfP1o0+SrNXuQGZJbOWk7u0IKJExBYuJvJVi8opZMQIf5rRWT4OCH2kZVCZRlPmRc9yCBz6o7d4OPKkgyZNgE5GEO/t9JSp5bgv4qf8wvFz91g4gh5qsgllySHLKf3urDhQ38hmXxedGTRGCeG9ejUGb2rTKYNe64g1VxVlAeL66mOUUvvpjJ1cQA1TH7G5EngQf0/Q2y3hIA9L6YXhAeA24MMwaDJdIfR+gomi0/8yXjGh0czEC5UbObbd0F5d34y8c2dmoae7kTu14HaxD8caxJKHeSsmZCqQ+3qo1rF4bhr0oTEfzf4rb8mqQLfyE/V5+0APBLtfNT5bEYkex+UA4cQ5RPFqz/DP1OzJDOlGqOi8+ImRZqhFWYWRuHboeAH8ngsFmIRQR7q0KtzAeqPBoJyJjTuInkGjN1aATriglRJ6EA/xwx3u1u/HiK7/g0pfl+G4yfyg8+9Y3aaeCDhcLLMFxSAgBWeeTfBWvoEA1CFknUwa/9FjvogU0v7/9gELGB1lGD0mxzUB9dKGAa/KDunVzIS0kXdS+YSdCvLgW+jP5SdByirjbEW3EIg0cjLkYHee83xxGnUoR7k2FkZZ0HJQ5HsGJODWhjaJDoNeXztf0bvsS3n0B1gHvRw8bAM/PqrNynvIxOYq6SuZjoLudoaR0NA3Thbn/i8T3Sl6ZkjNH4Mq4RUEh29Lljxk0upXxHuEhAaRKD+wCejg387b6a30pQe0faARjYV6peqLUMAdh5b38Uug8Cdb5byaoHcaQ1ILY/1VckgI+iQ3/jfF+2t8sgGpGTtAtZcCwXkmJOAwRjn5ymLpuaf8zhsX2JK0hIti2O4vi84c/ok01UWwOW/1EQ1LKt3VEbLVsHA7Lcz39pBJtjZl3B2fSt9QPJcko0eKKjksS/TouEUY89Q=="
+  }
+}
