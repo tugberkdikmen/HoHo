@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ho Ho — Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@600;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>if (!sessionStorage.getItem('hoho-admin')) location.replace('index.html');</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" data-text="Ho Ho">Ho Ho</span>
+      <span class="brand-sub">Noel Baba'nın masası 🎅</span>
+    </div>
+    <nav class="top-links">
+      <a href="index.html">Ana sayfa</a>
+      <button id="logout" class="secondary small" type="button">Çıkış</button>
+    </nav>
+  </header>
+  <p class="lead">Her şey bu tarayıcıda çalışır, hiçbir yere gönderilmez. Sonunda indirdiğin <code>data.json</code>'u siteye yüklersin.</p>
+
+  <section class="card">
+    <h2>Yayındaki çekiliş</h2>
+    <p class="muted">Sitedeki son yayını açıp kaldığın yerden devam edebilirsin. Bu tarayıcıda kayıtlı bir taslak varsa sayfa onu gösterir.</p>
+    <div class="actions" style="margin-top:0">
+      <button id="loadSite" class="secondary" type="button">Sitedeki data.json'u aç</button>
+      <button id="loadFileBtn" class="secondary" type="button">Dosyadan aç</button>
+      <input id="loadFile" type="file" accept=".json,application/json" class="hidden">
+    </div>
+    <div id="loadMsg" class="msg"></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">1</span>Katılımcılar</h2>
+    <label for="title">Çekiliş adı</label>
+    <input id="title">
+    <label for="personInput">Kişi ekle</label>
+    <form id="personForm" class="row add-row" autocomplete="off">
+      <input id="personInput" placeholder="İsim yaz, Enter'a bas" autocapitalize="words" spellcheck="false">
+      <button type="submit">Ekle</button>
+    </form>
+    <div id="peopleMsg" class="msg"></div>
+    <ol id="peopleList" class="people"></ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">2</span>Kısıtlar</h2>
+    <p class="muted">Kime kimin çıkmaması gerektiğini ekle (ör. eşler, kardeşler, geçen yıl birbirine çıkanlar).</p>
+    <div class="row">
+      <div><label for="exFrom">Bu kişiye</label><select id="exFrom"></select></div>
+      <div><label for="exTo">bu kişi çıkmasın</label><select id="exTo"></select></div>
+      <label class="check" style="flex:0 0 auto"><input id="exBoth" type="checkbox" checked> iki yönlü</label>
+      <button id="exAdd" type="button">Ekle</button>
+    </div>
+    <ul id="rules" class="rules"></ul>
+    <label class="check" style="margin-top:16px"><input id="noMutual" type="checkbox"> Karşılıklı çıkmasın (A→B ise B→A olmasın)</label>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">3</span>Çekiliş</h2>
+    <p class="muted">Çekilişi yap, sonra gerekirse listeden elle değiştir.</p>
+    <div class="actions" style="margin-top:0">
+      <button id="draw" type="button">🎲 Çekilişi yap</button>
+      <button id="toggleShow" class="secondary" type="button">Sonuçları göster</button>
+    </div>
+    <div id="drawMsg" class="msg"></div>
+    <table id="assignTable" class="hidden">
+      <thead><tr><th>Hediye alan</th><th>Kime alacak</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">4</span>Kişi şifreleri</h2>
+    <p class="muted">Her kişiye kendi şifresini ve linkini özelden gönder. Şifreler sonuç değişse de aynı kalır.</p>
+    <div class="actions" style="margin-top:0">
+      <button id="copyAll" class="secondary" type="button">Tümünü kopyala</button>
+      <button id="dlPw" class="secondary" type="button">Şifre listesini indir</button>
+    </div>
+    <table id="pwTable" style="margin-top:12px">
+      <thead><tr><th>İsim</th><th>Şifre</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">5</span>Yayınla</h2>
+    <p class="muted">Sonuçlar her kişinin şifresiyle, senin kopyan da admin şifrenle kilitlenir.</p>
+    <div class="actions"><button id="publish" type="button">🔒 data.json oluştur ve indir</button></div>
+    <div id="pubMsg" class="msg"></div>
+  </section>
+
+  <div class="actions">
+    <button id="reset" class="danger" type="button">Taslağı sıfırla</button>
+  </div>
+</main>
+<script src="crypto.js"></script>
+<script src="admin-config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
