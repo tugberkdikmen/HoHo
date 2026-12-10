@@ -78,7 +78,6 @@ $('#note').addEventListener('submit', async (e) => {
 
 // ================= Sahne =================
 async function play() {
-  $('#revealGiver').textContent = current.giver;
   $('#revealName').textContent = current.receiver;
   document.body.classList.add('away'); // kurabiye ev ve kızak yalnızca ana ekranda
 
@@ -317,8 +316,32 @@ async function openGift(gift) {
   showReveal(gift);
 }
 
+// Sonucu daha önce görmüş olanlara (bu cihazda) farklı, şakacı bir mesaj gösterilir.
+const SEEN_KEY = 'hoho-seen';
+const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+function getSeen() { try { return JSON.parse(localStorage.getItem(SEEN_KEY)) || []; } catch { return []; } }
+function markSeen(name) {
+  const seen = getSeen();
+  if (!seen.includes(name)) { seen.push(name); localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); }
+}
+function setRevealText(giver) {
+  const top = $('#revealTop');
+  const again = getSeen().includes(giver);
+  const [before, after] = again
+    ? pick([['Evet ', ', hâlâ aynı kişiye alıyorsun:'], ['', ', tekrar baktın ama sonuç aynı:'], ['Hiçbir şey değişmedi ', ', yine:']])
+    : ['Merhaba ', '! Hediyeni alacağın kişi:'];
+  const b = document.createElement('strong');
+  b.textContent = giver;
+  top.replaceChildren(before, b, after);
+  $('#revealNote').textContent = again
+    ? pick(['Maalesef değiştiremezsin! 😄', 'Noel Baba kararını verdi, itiraz kabul edilmez 🎅', 'Kaç kere bakarsan bak, değişmeyecek 😅'])
+    : 'Kimseye söyleme! 🤫';
+}
+
 function showReveal(fromEl) {
   const reveal = $('#reveal');
+  setRevealText(current.giver);
+  markSeen(current.giver);
   reveal.classList.add('on');
   const frame = reveal.querySelector('.card-frame');
   $('#close').focus({ preventScroll: true });

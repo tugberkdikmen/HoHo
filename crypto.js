@@ -56,7 +56,38 @@ const HOHO = (() => {
   }
 
   // Kişi şifreleri her iki tarafta da aynı şekilde normalize edilir.
-  const normalizePersonPassword = (pw) => pw.trim().toLowerCase();
+  // Kişi şifreleri her iki tarafta da aynı şekilde normalize edilir:
+  // boşluklar atılır, küçük harfe çevrilir, Türkçe harfler sadeleşir (kızak = kizak = KIZAK).
+  const TR_MAP = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i', û: 'u' };
+  const normalizePersonPassword = (pw) => pw.toLocaleLowerCase('tr').replace(/\s+/g, '')
+    .replace(/[çğıöşüâîû]/g, (c) => TR_MAP[c]);
+
+  // Yılbaşı temalı kelime + iki basamaklı sayı (ör. "geyik42").
+  // İsim olarak da kullanılan kelimeler (Can, Yıldız, Melek...) bilerek listede yok.
+  const WORDS = [
+    'geyik', 'kızak', 'çorap', 'hediye', 'kurabiye', 'zencefil', 'kardanadam', 'kartopu',
+    'mandalina', 'kestane', 'şömine', 'baca', 'fener', 'atkı', 'eldiven', 'bere', 'kakao',
+    'tarçın', 'kozalak', 'çam', 'penguen', 'kutupayısı', 'buzpateni', 'rengeyiği', 'çıngırak',
+    'mum', 'çikolata', 'kayak', 'buzul', 'süsleme', 'lapa', 'yılbaşı', 'kartanesi', 'boncuk',
+  ];
+  // used: zaten verilmiş şifreler; avoid: kelimeye benzememesi gereken kişi isimleri
+  function friendlyPassword(used = new Set(), avoid = []) {
+    const avoidN = avoid.map(normalizePersonPassword);
+    const usedWords = new Set([...used].map((p) => normalizePersonPassword(p).replace(/\d+$/, '')));
+    const ok = WORDS.filter((w) => {
+      const n = normalizePersonPassword(w);
+      return !avoidN.some((a) => a && (n.includes(a) || a.includes(n)));
+    });
+    const fresh = ok.filter((w) => !usedWords.has(normalizePersonPassword(w)));
+    const pool = fresh.length ? fresh : ok.length ? ok : WORDS;
+    const usedN = new Set([...used].map(normalizePersonPassword));
+    for (let i = 0; i < 200; i++) {
+      const r = crypto.getRandomValues(new Uint32Array(2));
+      const pw = pool[r[0] % pool.length] + String(10 + (r[1] % 90));
+      if (!usedN.has(normalizePersonPassword(pw))) return pw;
+    }
+    return pool[0] + String(Date.now() % 1000);
+  }
 
   // Admin girişi: şifrenin kendisi değil, PBKDF2 özeti saklanır (admin-config.js).
   async function hashPassword(password, saltB64) {
@@ -75,5 +106,5 @@ const HOHO = (() => {
   // Türkçe büyük/küçük harf (İ/ı) doğru eşleşsin diye.
   const normalizeName = (s) => s.trim().replace(/\s+/g, ' ').toLocaleLowerCase('tr');
 
-  return { encryptJSON, decryptJSON, randomPassword, normalizePersonPassword, verifyAdmin, normalizeName };
+  return { encryptJSON, decryptJSON, randomPassword, friendlyPassword, normalizePersonPassword, verifyAdmin, normalizeName };
 })();

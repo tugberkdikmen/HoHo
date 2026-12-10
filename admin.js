@@ -29,6 +29,21 @@ function loadDraft() {
   } catch { /* yoksay */ }
 }
 
+// ---------- Şifre üretimi ----------
+// Kelime+sayı; başkasının şifresiyle ve kişi isimleriyle çakışmaz.
+function newPassword(forName) {
+  const used = new Set(Object.entries(state.passwords).filter(([n]) => n !== forName).map(([, p]) => p));
+  return HOHO.friendlyPassword(used, state.participants);
+}
+function regenerateAllPasswords() {
+  if (!state.participants.length) return;
+  if (!confirm('Herkese yeni şifre verilecek. Eski şifreler, yeniden yayınladıktan sonra çalışmaz. Devam edilsin mi?')) return;
+  state.passwords = {};
+  for (const p of state.participants) state.passwords[p] = newPassword(p);
+  saveDraft();
+  renderPasswords();
+}
+
 // ---------- Katılımcılar ----------
 function applyParticipants(list) {
   state.participants = list;
@@ -38,7 +53,7 @@ function applyParticipants(list) {
     if (!set.has(k) || !set.has(state.assignments[k])) delete state.assignments[k];
   }
   for (const k of Object.keys(state.passwords)) if (!set.has(k)) delete state.passwords[k];
-  for (const p of list) if (!state.passwords[p]) state.passwords[p] = HOHO.randomPassword();
+  for (const p of list) if (!state.passwords[p]) state.passwords[p] = newPassword(p);
   saveDraft();
   renderAll();
 }
@@ -284,7 +299,7 @@ function renderPasswords() {
     regen.style.marginLeft = '6px';
     regen.onclick = () => {
       if (!confirm(`${p} için yeni şifre üretilsin mi? Eski şifre yeniden yayınladıktan sonra çalışmaz.`)) return;
-      state.passwords[p] = HOHO.randomPassword(); saveDraft(); renderPasswords();
+      state.passwords[p] = newPassword(p); saveDraft(); renderPasswords();
     };
     td.append(copy, regen);
     tr.append(td);
@@ -292,6 +307,7 @@ function renderPasswords() {
   }
 }
 $('#copyAll').onclick = async () => { await navigator.clipboard.writeText(pwText()); $('#copyAll').textContent = 'Kopyalandı ✓'; setTimeout(() => { $('#copyAll').textContent = 'Tümünü kopyala'; }, 1500); };
+$('#regenAll').onclick = regenerateAllPasswords;
 $('#dlPw').onclick = () => download('sifreler.txt', pwText(), 'text/plain');
 
 // ---------- Yayınla ----------
