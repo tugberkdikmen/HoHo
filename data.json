@@ -1,92 +1,110 @@
 {
   "version": 1,
   "title": "Yılbaşı Çekilişi",
-  "updatedAt": "2026-12-10T15:58:44.997Z",
+  "updatedAt": "2026-12-11T17:56:01.114Z",
   "participants": [
-    "Tuğberk",
-    "Cansu",
     "Efe",
     "Ege",
-    "Nilsu",
-    "Baran",
-    "Emre",
     "Doğa",
-    "Berkay",
-    "Ceren Gümüş",
+    "Emre",
+    "Tubi",
+    "Cansu",
+    "Baran",
+    "Nilsu",
+    "Ilgın",
     "Ceren Kayrakçı",
+    "David",
+    "Ceren Gümüş",
+    "Berkay",
     "İbo",
-    "Ilgın"
+    "Ulaş",
+    "Defne"
   ],
   "entries": {
-    "Tuğberk": {
-      "salt": "aTJVqTkmcZrBw9R8U+9IPg==",
-      "iv": "nYeCbRVI0wA8Ytfi",
-      "ct": "XhI7NfTVaGN7hIqb75B4SUGrbAmYpbiGquQEGV6a9QAoHNoKf2J6YQdM/rQPKbHILmh4bOl58og="
-    },
-    "Cansu": {
-      "salt": "uITAAbFhxc3/WfkXS4N6YQ==",
-      "iv": "uvtzhsUkPHMQW2ll",
-      "ct": "cYOYPn2dkvq6OqvtYJS6R36htTBWoYSzLFR4zU7mKGVW0gtS3CRWH16GvDc9Av2/jjxh"
-    },
     "Efe": {
-      "salt": "3kveqrZt3F64P24+93R4Sg==",
-      "iv": "0YsIMPulO6oRJuKg",
-      "ct": "dq4c+jE0jmSXaFis1UNQOA4CCeLyMpA0USkvntGVgljMPqmEocMcDYbgSZfoL9Xh6s+j1vXJHlQjs8vjPA=="
+      "salt": "aHq++AvwTNpZvZ+F/sWbCA==",
+      "iv": "5SFpNo6NPTY5zmsg",
+      "ct": "Gl7KC7zkWhfBHom6y5jTR/jjAo63Z2ZpDe9ruN1g3LnUiT16euOLmmzklAbKZoO5hQ=="
     },
     "Ege": {
-      "salt": "kK66Rzj5fCHtPoZEDhPZxg==",
-      "iv": "6UDwwuZUPwiZpIfC",
-      "ct": "bAHJ4sofgmggjhH4RZPnop1DcvhPsXSnB4grGBvWJU74brMheWAwbcZfLF0pLX8SrBY="
-    },
-    "Nilsu": {
-      "salt": "lU39sBYIhLqJBNZGZMNN2w==",
-      "iv": "7c/AOcyUt5wxXGmn",
-      "ct": "kYVVtYiMO54dCeTySn5axmeFeWraAuN9eGTfQfGVVC2f8mAGmsUcJ1x5bwUdE46ZZ/E="
-    },
-    "Baran": {
-      "salt": "XbAbOvxoVwaT3jFIRdj0dQ==",
-      "iv": "doAFkrZi1zMJ1muY",
-      "ct": "mdg5e1TanfCT2sUdhwHnBL1rxfdzk5S07a9sT7RTjmQLXU3AlzKD9u3vDhzCyFRzI4kdnPVRFA=="
-    },
-    "Emre": {
-      "salt": "TGtenu13/ewA2bpsM+zg6Q==",
-      "iv": "g5azCKDSlMx45z/o",
-      "ct": "XbaxB2pCLtbaOZqZhNPp84l6wGvSADABdGOZ9Kqfy7S3SaNnDXMehjNMhGlhOhLpOQ=="
+      "salt": "OFBmAKRMrH7N7S/77GxrzA==",
+      "iv": "Nt37U9Ia4XCkj7vm",
+      "ct": "oXRA3qbL+j2lfPmkNEQ8+6YNDKuSzhKE6zKRC4tSkT/vwKdwopFENuyp/o7KIz7Ab7rasQ874s27fPPYvg=="
     },
     "Doğa": {
-      "salt": "66BzUPHvFla0qx2mLtSu/Q==",
-      "iv": "mKxfQpQ3098BFT3l",
-      "ct": "4JdA2EWxYPMV6CvPlVJJ+blDWn8xl5y7V4o+PVbcpi7/KvA//nNBlW7KNbq/ssL/YLl54Vg="
+      "salt": "dbp38UZrGJdi8ClAYTZTHg==",
+      "iv": "94YEHJNfd3jeDp+j",
+      "ct": "Gc0VTQ/2+Tsp/ijbL5pHf7TKVUMuVHbmH0DnXs1oYGVFU61bVx6IfqO1gL3rUwaHZZdbTL0="
     },
-    "Berkay": {
-      "salt": "SX6k07Sr03W782wWMdjByg==",
-      "iv": "OhaGxHDATc0tCHrr",
-      "ct": "YKFrQ8piIr92FoDRWl8+/QQFXezP8q5RP7Lo+FWzC11Q1o28/ZkvJFlCbEX/okemDHofh+Q="
+    "Emre": {
+      "salt": "68eQhAl1ujFtopYGWaEdAQ==",
+      "iv": "dwOhCCj24S1FFVMv",
+      "ct": "/7dZ+veRlfZgueNB07lchp9S+r/WiKcIbevNMBlTyw9x4gD3ctDiamLxah6ayUroJ2A5"
     },
-    "Ceren Gümüş": {
-      "salt": "RioFM3fLeZrn8068oH1dDQ==",
-      "iv": "wg3252Qqp7l5vJ3n",
-      "ct": "GnJA4g3puhk00+r36ue8Fmbc4CPGQljBiNl0Do/Zp4ZPomA3jtzjgxOFtHO/aUzxWCHVYSS2nvkw50CUJw=="
+    "Tubi": {
+      "salt": "0YEYTCmlBkeHrug04ITcvQ==",
+      "iv": "DwdMyJerpACSB+kJ",
+      "ct": "5QXsInqw5BAtSBLDHyGOFVErmNHPnV9G/moLAXrhR5RZQW7HTdttBTIzNH4+NjVi6Q=="
     },
-    "Ceren Kayrakçı": {
-      "salt": "+V6vmo6Dn/Xhi5raEJiN7Q==",
-      "iv": "JhuOpaXc+oY1MRNM",
-      "ct": "x9LycYHfjTvGprHMSbQX13CZL083RvcT42WHjUxxlx631MbjJHp+QBZ6duTubHs8QTYFX50gGEm3+mgDVzk="
+    "Cansu": {
+      "salt": "lFo1qLao5xOV7JU1w9X+vA==",
+      "iv": "ZCF0//t1Fq8DGe9n",
+      "ct": "i74gHc/qs+4GPEJA1d00fv74CowLqmL5UwPHWq7kTdEGEEKM1Y3BeZ+QRsacQ9iCVdcUpco="
     },
-    "İbo": {
-      "salt": "ZrDOTqdiEvo/UiYQ9R9TDw==",
-      "iv": "2Tr3INPttgcSJSr1",
-      "ct": "0kzuKOPt5yGgcjenAgW54b1T/oyAAyJIWbdCu+qeo8/kMauJgdoCk6sw906hMm9iKjNeyjZZTMvZyuh0"
+    "Baran": {
+      "salt": "aB6J002jMcPHabSsP6nEdw==",
+      "iv": "XkN01EFuud354Q8C",
+      "ct": "W0u+UN1oXjDi81RORkYMD0eDIvtQs3HqpAQbHTlBNSqqOvzo+C5e6q0WHo7AtiLFWjfAmbRMKHRWQg6QRg=="
+    },
+    "Nilsu": {
+      "salt": "hbHZe4WSdQPSiZKtag8p7A==",
+      "iv": "wRgzaLI422Kvce9Z",
+      "ct": "HT1fkar8Y9n+zhuAO+NYHsky/K39nTks/pT3MSn5BUkhWyFBF0elxaYimGRBJvSF7g8="
     },
     "Ilgın": {
-      "salt": "juQe+2kma47NG4qdv81w+A==",
-      "iv": "ImmwSsW+/ibn1YMG",
-      "ct": "i44gq0aHyCYGCm7bvLrROPw8MvTTFE44/cZf20/GLIuFAkTTShq/KMMaazsJBQdoN8y23Ls="
+      "salt": "MM85aMfUk9YUlZHbI3ERDw==",
+      "iv": "bA2hTHeZT9cxyJJh",
+      "ct": "cOw14cu9mQvDin3iYRld5YffGx7LUgE5Cc3mTxdQ8cf/bhSHV36WGmjIgw0RzCiAxeKK3jg="
+    },
+    "Ceren Kayrakçı": {
+      "salt": "aTVooH9lAzhHF1JtaHReyg==",
+      "iv": "VU7z2vLosPjXbLTC",
+      "ct": "jOoI+hElkzwCNKRUNEnPQItuAKDpISyyd3vyPKmV0QSgNF4zMHJgVjpovb1cjJyc43Xv69Ve/ifaYXJAMc73"
+    },
+    "David": {
+      "salt": "L9hF5RIh0yzYEDQhxeQ+4w==",
+      "iv": "kU7A5zeD+/GHgO8e",
+      "ct": "12Ypwuz9R3pyK1TSbXBwWdduhFh3LIM1FYR2/AfoNxLOT7fejXDkF4jiAO84LTGIPI6DNg=="
+    },
+    "Ceren Gümüş": {
+      "salt": "M/JVTlCHx03azpRUXMpjxQ==",
+      "iv": "lhodffrHLc3Kze/G",
+      "ct": "8w7QSh1ghXt+wff4i9OPeteXpmjqaU3g3jfTD0MUF1VSAELh7/6M2MDaSiSv8MB7HdrIucyK95vkVZ3OSg=="
+    },
+    "Berkay": {
+      "salt": "GrwJCFdKIp4j1R8Bcq0NdA==",
+      "iv": "cQlsLY+OwvmeNSgr",
+      "ct": "friXv1tp++QIXoRxQJEweDcr7666gzLyhj81JiwgcPXNIkz6lSwcicrr7H98rDlwj8G/Pg=="
+    },
+    "İbo": {
+      "salt": "OJINDY7sRakg89ItdxWyYw==",
+      "iv": "9CFDANmbocFp3/av",
+      "ct": "EkGVevNHpQY45VXPCN/n81j4487UgSXrcGiVkpUAZgudpD5jBUth4wx8ucx0Mbp2iRia"
+    },
+    "Ulaş": {
+      "salt": "C9x0Xb+VPbucwIL1yaxPSQ==",
+      "iv": "2f4NkAvNSQ+vEQLI",
+      "ct": "ZLrq+oIOya/c3vJ/mlMGPxh1j0fbNrNHq/4ey2Ju7NpJjBrN7TB/KqAlhdQn9tE4EE6MTA=="
+    },
+    "Defne": {
+      "salt": "qraXpBng+ulA4RkyPj3EAw==",
+      "iv": "rzZcj0NuvzYbZ448",
+      "ct": "c8MHSHihvVtmFC4aj6e8PTGbs+0bYl2xvGGk+5BMB4MQzhVwNnUG2M+snXNg4j3/Awrq"
     }
   },
   "admin": {
-    "salt": "PbE9Ay27v93GWIpj2ZS6ew==",
-    "iv": "DXcKnByZ5yqbFzp/",
-    "ct": "RuYKjRMCg7KOhvc2IV9KXLtl1dtFj1Bahn6ubDKW15H5XDnXDhY2DbKWDtdOdMaLgw08qIgHu+cDiLF4pFiWmTajil2J7Hq92+mlrcaPQEfqdrKDoNFTrDjgQghpqi/s86YMGXWh6p0mtL8oHWbCHSOSCyCReHBOsGsvnH8j/gQFyOulJtFc8OkANPIf8OBxJMp0ju/aStuOytiFkCEW+dKvAXbLxFCt0XeKgu09Z+4CVwzb2rPeaLXJmucwtlhTGKk5nb/dXzEaXGn4kED0J7X3rlkaJUN/RrKfQeyrCvUTx5+fH5JLkzN2EMbVK49cXUnitncKcUWP16D+q8K7gHZMfAZmv7itoaYQdntdnJjb95zp/Ok6Q1oqRFI3PoiK/DlykI/sOudsJQoO9HlzkH+eW67x96kKyIkosdXlMFyBjnRqYjD1614l2EbTLPmeylIIFk2ssKu9I3wywIZg2Bb8jmm/BXn3LLCS2v8GlRUwjSh/u+3RTgXaTH1hc6WNWryWo77/8S9sfEv/VI+XHuqZyzZ4hXbsNaGnCGQknAYCP94As9Dw5uAt7I+/weKEY0z1HsQOR/ezJg3r4iPtoMyt/+gQqFIBgaO4hDaQEoOQdQtAhQloL/XoZm/k5YLbHx4YFoMXoUNLSJcLxvnshVaJPf+1FBX3K1tH9jsXD4o6K8dkEMuk57Kl8ytiPEP5NX7ELRyaqWjBov73poUq1h7GszREwkNY8mB/grj9+nvsjDm/Qj5ELvQyAVPmnWdQXolmk6dj3f4BP/EhVoia6kqiCP4uTPGSFv4g7FqPmQGe7ClninTf2PGNgc3AI0lI/N293Jomf83QuqnYYlsQcC5U3CpTS+d6bW1V4riCNK/NDI7pdjTHr/0PleuHIGpX/R2eVMjVvX0tMGDvGpNeMO9OW0RSErVHFwO21ajH368mDHHRBvKswDLVxDewmD10AnmJZpaFSLXmPLNaGTDzWMPcgfH5ZkNZLc/rDqWidNNMDaZHE5uFUOh1GAujoVjCFXMuzJ1XSqCf+zH8brXK6ySADf+S2kZxyZuGC8aTgLtWf9czJlZ2NUdk4IxmfkRkvvIBly3uXTDd55IGTM5xSRPEBeBIDDFH0anD/D0jSDg+L/d3Hj2HD2BLju/uz5AmJ2h+Buw+CtAvBKPC0QIEirtS7WFw+fEi7RemKdmSsKKgsdM="
+    "salt": "m4RZPftLr08Dvp+R02GawQ==",
+    "iv": "DK+7/nCOv7QFNe3g",
+    "ct": "SEvabYJmyxxrWzP5iT+1pxxtD573CKqX8qS4uC9/di010OWwZczPXdPTslaOfppGQUE1h9H4RCwMfIC8qK4tUDOeawg5p09HBVuy/w5g4XDMGbdFUB3ntb4vdj1Cp1QYNhvK97dwrao+KcD7sL3lJIkpUmM67CEcZLAPZEJNyyhWkP/AE/onaivZ2EoqXR+YfsXx41QpY5VOIqA9QKnPCDjQbZ6PmPWw9ToE2SDhB/BAF7QOjLJ6cYK36+B15wslosmgJfL/wUhIQdg1y0bw7H5O8h4s/Nq+4d9EgZb6U2Zqpnq7NYghWPoLZWZ3G9Jd3TAxuFkQ6BKG0RJuEkGSQknWqEwzO0/j4Un+7fIfbVokTrMnAnJqWpAEbDnhfiRuS4FBIRzL7ltnjAgdczZ/lvoPn9bMZMA57+XOu9k1gAZ6GwHcXCSzeZ0V1fwIyLVuJ+wscL3txfl0M8rGhYZ9gSe+iTZvExQ48IqJbdNczYLddr1vJVE+vsvguubHuQZshN9dySe04/pi+U2ITHZp46r7RjgAEQ/jfn72ZIYQQgK1m5N6LLH+r8Uofb33+co3pIXWQdRH8IaKi/btlPIHTsofvcKfWQywdwRSPuVnIJlK/z8SGGkoAhG2h5AHEgyl0l8MHUmp2ekZu3j4PJ8ty/1/I58y1vs4c+QQS84KDJh1/bZO8cLpxkdkXWRU4AME0vCeQmE9T6WgZzC5ip7WcUhiMyhfB5Yom7LBHcfk/CMr/XAasxLq4p/BTWkScDI1gctHkuTQzwJ8+KMKL0IBRtFKRD72zsh8Z9b5E5E3q8nHhkjKqZGOOfK7a8JfUGALawPXossDqti47tyW34WbtdCCRdnAgvShETqe1/ogTLV7vWBJJBBFsGERJLbqb2Hy2uzr338gqJn/TXJwaCtQP4kYoQRLQrvidmDvIpudI60oA6i8LOCEnJevtvl0cy8HSFgQTWctAIE5ze4LsY1CmgmN7dMRqCSAaRpekFxKWTtk6H2LU8QQESGXfldXu3VvTOEJjZMSeEd2BF2ZkXmioSHpYTGaGT/XJ5Fz+UGL99kkBEK1DRPT3KOfXMqnmyBKl8JD68ncbuP1rpjncVRYUiv8Ei660kI2d2QO+9luxenSEdL+MhjgysNhkOsToYDqEYtMd6hV5KJwt7eZp6eoLaKHgg+Ou58NCYaFpJJtNiZhJBFXZNwICwEGH5DToJNBBRu4DSwZihC0CLc+KVEABacCRm0391mxBFgWtQtMWTBbYHPBl5CR3NrHGVwicszuv6ShTHLBBaK4vtfCFcAbBX9wgvwEQ/mmHtgR5v5R0aWMMr+HoPu0ZI00j6uzaoqME9SBwvmuJptE2PLown15a9FcVkR/QoplnOlmnkJlAnAEQ098cfk52MCkBtOQwNjuhJcwV+NUDJFmDgx8Q35Tx/PoUtLA2kX9xDXRpY+mE3Of"
   }
 }
